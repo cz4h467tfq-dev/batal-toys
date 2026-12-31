@@ -28,104 +28,82 @@ window.STORE = {
    "id": "ride",
    "en": "Bikes and scooters",
    "ar": "دراجات وسكوتر",
-   "img": "bike.webp",
-   "bg": "#cfe8fb"
+   "img": "type-ride.webp",
+   "bg": "#8fd0ff"
   },
   {
    "id": "music",
    "en": "Music",
    "ar": "موسيقى",
-   "img": "darbuka.webp",
-   "bg": "#ffe7a3"
+   "img": "type-music.webp",
+   "bg": "#8fd0ff"
   },
   {
    "id": "building",
    "en": "Building",
    "ar": "بناء",
-   "img": "blocks.webp",
-   "bg": "#d6efd2"
+   "img": "type-building.webp",
+   "bg": "#8fd0ff"
   },
   {
    "id": "sport",
    "en": "Sport",
    "ar": "رياضة",
-   "img": "bball.webp",
-   "bg": "#dfe0ff"
+   "img": "type-sport.webp",
+   "bg": "#8fd0ff"
   },
   {
    "id": "pretend",
    "en": "Pretend play",
    "ar": "تمثيل وخيال",
-   "img": "house.webp",
-   "bg": "#ffdbe5"
+   "img": "type-pretend.webp",
+   "bg": "#8fd0ff"
   },
   {
    "id": "games",
    "en": "Games",
    "ar": "ألعاب",
-   "img": "train.webp",
-   "bg": "#cfe8fb"
+   "img": "type-games.webp",
+   "bg": "#8fd0ff"
   },
   {
    "id": "learn",
    "en": "Learning",
    "ar": "تعليم",
-   "img": "robot.webp",
-   "bg": "#ffe7a3"
+   "img": "type-learn.webp",
+   "bg": "#8fd0ff"
   },
   {
    "id": "baby",
    "en": "Baby",
-   "ar": "للأطفال الرضّع",
-   "img": "rings.webp",
-   "bg": "#ffe0c6"
+   "ar": "للرضّع",
+   "img": "type-baby.webp",
+   "bg": "#8fd0ff"
   }
  ],
  "products": [
   {
-   "id": "e-scooter",
-   "name": "Electric scooter",
-   "ar": "سكوتر كهربائي",
-   "desc": "Folding electric scooter with a front motor, disc brake, bell, lights and front suspension. The manual gives a top speed of 25 km/h and a maximum load of 100 kg. For riders aged 16 and over. Wear a helmet.",
-   "descAr": "سكوتر كهربائي قابل للطي مع محرك أمامي وفرامل قرصية وجرس وأضواء. السرعة القصوى حسب الدليل 25 كم/س والحمولة القصوى 100 كغ. لعمر 16 سنة وما فوق. ارتدِ الخوذة.",
-   "price": "",
-   "cat": "ride",
-   "min": 16,
-   "max": 50,
+   "id": "market-store",
+   "name": "Market store, 81 pieces",
+   "ar": "سوبرماركت للأطفال، 81 قطعة",
+   "desc": "A play supermarket with a cashier, cash drawer, shelves, basket and pretend food. Lights and sounds.",
+   "descAr": "سوبرماركت للعب مع صندوق ودرج نقود ورفوف وسلة وأطعمة للعب. أضواء وأصوات.",
+   "price": 45,
+   "cat": "pretend",
+   "min": 3,
+   "max": 99,
    "photos": [
-    "media/830894e634b623edadef3805f0b8e920.jpg"
+    "media/4996c92ebfd45020e5663bf353f08b30.jpg",
+    "media/60e9fa661de996896c0c0fc1e0990d17.jpg"
    ],
-   "bg": "#cfe8fb",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
    "sort": 0,
    "aud": [
-    "t",
-    "a"
-   ]
-  },
-  {
-   "id": "darbuka-green",
-   "name": "Green darbuka with Lebanon map",
-   "ar": "دربكة خضراء بخريطة لبنان",
-   "desc": "Green with mosaic style patterns and the map of Lebanon on the front. A real darbuka, not a toy. Come to the shop and try the sound before you choose.",
-   "descAr": "خضراء بزخارف على شكل موزاييك وخريطة لبنان من الأمام. دربكة حقيقية وليست لعبة. تعال إلى المتجر وجرّب صوتها قبل أن تختار.",
-   "price": "",
-   "cat": "music",
-   "min": "",
-   "max": "",
-   "photos": [
-    "media/16790867505aac56ce9e9730f849bff9.jpg"
-   ],
-   "bg": "#ffe7a3",
-   "was": 0,
-   "stock": "",
-   "img": "",
-   "sort": 1,
-   "aud": [
-    "t",
-    "a"
+    "p",
+    "j"
    ]
   },
   {
@@ -141,38 +119,15 @@ window.STORE = {
    "photos": [
     "media/a2fa67ab17b5548b29ca8d121e50e5ac.jpg"
    ],
-   "bg": "#cfe8fb",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
-   "sort": 2,
+   "sort": 1,
    "aud": [
     "j",
-    "t",
-    "a"
-   ]
-  },
-  {
-   "id": "market-store",
-   "name": "Market store, 81 pieces",
-   "ar": "سوبرماركت للأطفال، 81 قطعة",
-   "desc": "A play supermarket with a cashier, cash drawer, shelves, basket and pretend food. Lights and sounds.",
-   "descAr": "سوبرماركت للعب مع صندوق ودرج نقود ورفوف وسلة وأطعمة للعب. أضواء وأصوات.",
-   "price": 45,
-   "cat": "pretend",
-   "min": 3,
-   "max": 99,
-   "photos": [
-    "media/4996c92ebfd45020e5663bf353f08b30.jpg",
-    "media/60e9fa661de996896c0c0fc1e0990d17.jpg"
-   ],
-   "bg": "#cfe8fb",
-   "was": 0,
-   "stock": "",
-   "img": "",
-   "sort": 3,
-   "aud": [
-    "k"
+    "m",
+    "t"
    ]
   },
   {
@@ -188,14 +143,13 @@ window.STORE = {
    "photos": [
     "media/e21466d1f4d52c6d3a39dda0d8884f55.jpg"
    ],
-   "bg": "#d6efd2",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
-   "sort": 4,
+   "sort": 2,
    "aud": [
-    "t",
-    "a"
+    "t"
    ]
   },
   {
@@ -211,13 +165,13 @@ window.STORE = {
    "photos": [
     "media/a52ffeb1debf9e458d15de65bd63aee6.jpg"
    ],
-   "bg": "#ffdbe5",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
-   "sort": 5,
+   "sort": 3,
    "aud": [
-    "k",
+    "p",
     "j"
    ]
   },
@@ -234,15 +188,38 @@ window.STORE = {
    "photos": [
     "media/b0696aa55faff3d3100ed40c58630d10.jpg"
    ],
-   "bg": "#d6efd2",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
-   "sort": 6,
+   "sort": 4,
    "aud": [
     "j",
-    "t",
-    "a"
+    "m",
+    "t"
+   ]
+  },
+  {
+   "id": "darbuka-green",
+   "name": "Green darbuka with Lebanon map",
+   "ar": "دربكة خضراء بخريطة لبنان",
+   "desc": "Green with mosaic style patterns and the map of Lebanon on the front. A real darbuka, not a toy. Come to the shop and try the sound before you choose.",
+   "descAr": "خضراء بزخارف على شكل موزاييك وخريطة لبنان من الأمام. دربكة حقيقية وليست لعبة. تعال إلى المتجر وجرّب صوتها قبل أن تختار.",
+   "price": "",
+   "cat": "music",
+   "min": "",
+   "max": "",
+   "photos": [
+    "media/16790867505aac56ce9e9730f849bff9.jpg"
+   ],
+   "bg": "#ffffff",
+   "was": 0,
+   "stock": "",
+   "img": "",
+   "sort": 5,
+   "aud": [
+    "m",
+    "t"
    ]
   },
   {
@@ -258,13 +235,13 @@ window.STORE = {
    "photos": [
     "media/68cfda9ed084429569d01bf79dabdb63.jpg"
    ],
-   "bg": "#d6efd2",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
-   "sort": 7,
+   "sort": 6,
    "aud": [
-    "k",
+    "p",
     "j"
    ]
   },
@@ -281,13 +258,35 @@ window.STORE = {
    "photos": [
     "media/088dae5d3989e13801b1a5f42228c28d.jpg"
    ],
-   "bg": "#ffe7a3",
+   "bg": "#ffffff",
+   "was": 0,
+   "stock": "",
+   "img": "",
+   "sort": 7,
+   "aud": [
+    "b"
+   ]
+  },
+  {
+   "id": "e-scooter",
+   "name": "Electric scooter",
+   "ar": "سكوتر كهربائي",
+   "desc": "Folding electric scooter with a front motor, disc brake, bell, lights and front suspension. The manual gives a top speed of 25 km/h and a maximum load of 100 kg. For riders aged 16 and over. Wear a helmet.",
+   "descAr": "سكوتر كهربائي قابل للطي مع محرك أمامي وفرامل قرصية وجرس وأضواء. السرعة القصوى حسب الدليل 25 كم/س والحمولة القصوى 100 كغ. لعمر 16 سنة وما فوق. ارتدِ الخوذة.",
+   "price": "",
+   "cat": "ride",
+   "min": 16,
+   "max": 99,
+   "photos": [
+    "media/830894e634b623edadef3805f0b8e920.jpg"
+   ],
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
    "sort": 8,
    "aud": [
-    "b"
+    "t"
    ]
   },
   {
@@ -303,14 +302,14 @@ window.STORE = {
    "photos": [
     "media/fc53c205cfae070f2e4581c03e7a497b.jpg"
    ],
-   "bg": "#cfe8fb",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
    "sort": 9,
    "aud": [
-    "t",
-    "a"
+    "m",
+    "t"
    ]
   },
   {
@@ -326,13 +325,14 @@ window.STORE = {
    "photos": [
     "media/abfc0a5a49283603c0a7eed6cfa9ad10.jpg"
    ],
-   "bg": "#ffe0c6",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
    "sort": 10,
    "aud": [
     "j",
+    "m",
     "t"
    ]
   },
@@ -349,13 +349,14 @@ window.STORE = {
    "photos": [
     "media/4622c2a7b7b7216d5fe4bc6f3aa156f6.jpg"
    ],
-   "bg": "#cfe8fb",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
    "sort": 11,
    "aud": [
-    "k"
+    "p",
+    "j"
    ]
   },
   {
@@ -372,7 +373,7 @@ window.STORE = {
     "media/f1358715cf6f5fd8d219548b561ec2ca.jpg",
     "media/c2331ac7dfcc911f0fb1f1a8428727f9.jpg"
    ],
-   "bg": "#ffe7a3",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
@@ -394,13 +395,14 @@ window.STORE = {
    "photos": [
     "media/87d415d806dc303cb5596aa8382043e1.jpg"
    ],
-   "bg": "#cfe8fb",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
    "sort": 13,
    "aud": [
-    "k"
+    "p",
+    "j"
    ]
   },
   {
@@ -416,13 +418,13 @@ window.STORE = {
    "photos": [
     "media/16e4f83541325387967a6f841b5d8c3b.jpg"
    ],
-   "bg": "#dfe0ff",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
    "sort": 14,
    "aud": [
-    "j",
+    "m",
     "t"
    ]
   },
@@ -439,7 +441,7 @@ window.STORE = {
    "photos": [
     "media/ca4cc3ebcfa1bdb814a9cb2028181627.jpg"
    ],
-   "bg": "#cfe8fb",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
@@ -461,13 +463,13 @@ window.STORE = {
    "photos": [
     "media/0464ebaaa7c0d921f92861b89ad46884.jpg"
    ],
-   "bg": "#ffe7a3",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
    "sort": 16,
    "aud": [
-    "k",
+    "p",
     "j"
    ]
   },
@@ -485,14 +487,14 @@ window.STORE = {
     "media/a2f7b717e3a3946149a2fab900552b45.jpg",
     "media/d5de019deed299c2972e340ea77786b1.jpg"
    ],
-   "bg": "#ffdbe5",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
    "sort": 17,
    "aud": [
-    "t",
-    "a"
+    "m",
+    "t"
    ]
   },
   {
@@ -508,7 +510,7 @@ window.STORE = {
    "photos": [
     "media/07fc9ec75f64defa5294bf48db514baf.jpg"
    ],
-   "bg": "#ffdbe5",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
@@ -530,13 +532,13 @@ window.STORE = {
    "photos": [
     "media/489e6da964739bdf9361bac904e8df6e.jpg"
    ],
-   "bg": "#d6efd2",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
    "sort": 19,
    "aud": [
-    "k"
+    "p"
    ]
   },
   {
@@ -552,13 +554,13 @@ window.STORE = {
    "photos": [
     "media/b41eac45bbb3117e84bcae498cfcaba7.jpg"
    ],
-   "bg": "#d6efd2",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
    "sort": 20,
    "aud": [
-    "k",
+    "p",
     "j"
    ]
   },
@@ -575,14 +577,14 @@ window.STORE = {
    "photos": [
     "media/f11d2c613a3c0ac66f13a73217bf94a6.jpg"
    ],
-   "bg": "#d6efd2",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
    "sort": 21,
    "aud": [
-    "t",
-    "a"
+    "m",
+    "t"
    ]
   },
   {
@@ -598,7 +600,7 @@ window.STORE = {
    "photos": [
     "media/7d3d28cb7989bb26fa25f74b452d848a.jpg"
    ],
-   "bg": "#cfe8fb",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
@@ -620,7 +622,7 @@ window.STORE = {
    "photos": [
     "media/2fd5cd52005474fbd9466a72767ccc9c.jpg"
    ],
-   "bg": "#ffe7a3",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
@@ -642,14 +644,14 @@ window.STORE = {
    "photos": [
     "media/9c385c0fc0a411268b46daaebfa19e29.jpg"
    ],
-   "bg": "#ffe0c6",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
    "sort": 24,
    "aud": [
-    "t",
-    "a"
+    "m",
+    "t"
    ]
   },
   {
@@ -665,14 +667,14 @@ window.STORE = {
    "photos": [
     "media/380cb34605d5f3b0f914eb75d4a2abf4.jpg"
    ],
-   "bg": "#dfe0ff",
+   "bg": "#ffffff",
    "was": 0,
    "stock": "",
    "img": "",
    "sort": 25,
    "aud": [
-    "t",
-    "a"
+    "m",
+    "t"
    ]
   }
  ]
